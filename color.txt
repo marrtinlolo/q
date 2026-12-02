@@ -131,7 +131,7 @@ SUBTITULO=q
 
 # FOTO: 0 ninguna, 1 paloma, 2 estrella, 3 resucitado,
 # 4 virgen, 5 cruz, 6 vela1, 7 vela2, 8 vela3, 9 vela4
-FOTO=0
+FOTO=2
 
 # CORONA: 0 no mostrar, 1 mostrar
 CORONA=1
