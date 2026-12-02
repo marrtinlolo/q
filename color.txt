@@ -123,10 +123,10 @@ CONFIGURACION DE LA PAGINA
 
 
 # COLOR: 1 verde, 2 morado, 3 amarillo, 4 rojo, 5 rosa
-COLOR=3
+COLOR=2
 
 # TITULO Y SUBTITULO
-TITULO= prueba
+TITULO= p
 SUBTITULO=q
 
 # FOTO: 0 ninguna, 1 paloma, 2 estrella, 3 resucitado,
