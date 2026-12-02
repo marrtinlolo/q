@@ -1,1 +1,63 @@
+=================================
 
+CONFIGURACION DE LA PAGINA
+
+=================================
+
+
+
+
+# COLOR: 1 verde, 2 morado, 3 amarillo, 4 rojo, 5 rosa
+COLOR=3
+
+# TITULO Y SUBTITULO
+TITULO=Avisos parroq
+SUBTITULO=Práde
+
+# FOTO: 0 ninguna, 1 paloma, 2 estrella, 3 resucitado,
+# 4 virgen, 5 cruz, 6 vela1, 7 vela2, 8 vela3, 9 vela4
+FOTO=3
+
+# CORONA: 0 no mostrar, 1 mostrar
+CORONA=1
+
+# VELAS: de 0 a 4
+VELAS=1
+
+# NUMERO DE VENTANAS: de 1 a 15
+#si quieres más modifica esta línea
+#const cantidad = Math.max(1, Math.min(15, parseInt(config.NUM_VENTANAS || config.NUM_SECCIONES || "5", 10)))
+#el número 15 por el número que quieras de ventanas index
+#y añádelas abajo
+NUM_VENTANAS=8
+
+# VENTANA 1
+SECCION1=Horarios, misa
+ARCHIVO1=aviso1.txt
+
+# VENTANA 2
+SECCION2=Lecturas
+ARCHIVO2=horarios.txt
+
+# VENTANA 3
+SECCION3=Aviso uno
+ARCHIVO3=lecturas.txt
+
+# VENTANA 4
+SECCION4=Aviso dos
+ARCHIVO4=aviso2.txt
+
+# VENTANA 5
+SECCION5=Aviso tres
+ARCHIVO5=aviso3.txt
+
+# VENTANA 6
+SECCION6=Noticias
+ARCHIVO6=noticias.txt
+
+# VENTANA 7
+SECCION7=Información
+ARCHIVO7=Informacion.txt
+
+SECCION8=pi
+ARCHIVO8=yh.txt
