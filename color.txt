@@ -123,15 +123,15 @@ CONFIGURACION DE LA PAGINA
 
 
 # COLOR: 1 verde, 2 morado, 3 amarillo, 4 rojo, 5 rosa
-COLOR=2
+COLOR=3
 
 # TITULO Y SUBTITULO
-TITULO= p
-SUBTITULO=q
+TITULO= Parroquia Sierra(Prádena...)
+SUBTITULO=Adviento
 
 # FOTO: 0 ninguna, 1 paloma, 2 estrella, 3 resucitado,
 # 4 virgen, 5 cruz, 6 vela1, 7 vela2, 8 vela3, 9 vela4
-FOTO=2
+FOTO=0
 
 # CORONA: 0 no mostrar, 1 mostrar
 CORONA=1
@@ -144,22 +144,22 @@ VELAS=1
 #const cantidad = Math.max(1, Math.min(15, parseInt(config.NUM_VENTANAS || config.NUM_SECCIONES || "5", 10)))
 #el número 15 por el número que quieras de ventanas index
 #y añádelas abajo
-NUM_VENTANAS=8
+NUM_VENTANAS=4
 
 # VENTANA 1
-SECCION1=Horarios, misa
+SECCION1=Avisos
 ARCHIVO1=aviso1.txt
 
 # VENTANA 2
-SECCION2=Lecturas
+SECCION2=Horarios Misas,etc
 ARCHIVO2=horarios.txt
 
 # VENTANA 3
-SECCION3=Aviso uno
+SECCION3=Lecturas
 ARCHIVO3=lecturas.txt
 
 # VENTANA 4
-SECCION4=Aviso dos
+SECCION4=Santos y Festividades
 ARCHIVO4=aviso2.txt
 
 # VENTANA 5
