@@ -92,7 +92,7 @@ CONFIGURACION DE LA PAGINA
 # Formato: COLOR_DIA_DD-MM=número
 # ========================================
 
-COLOR=1
+#COLOR=1
 
 # ENERO
 COLOR_DIA_01-01=1
