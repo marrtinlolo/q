@@ -250,15 +250,18 @@
     }
 
     /* VENTANAS */
-    .seccion {
-      background: var(--panel);
-      border-radius: 14px;
-      margin-bottom: 22px;
-      box-shadow: var(--sombra);
-      overflow: hidden;
-      border: 1px solid var(--borde);
-      scroll-margin-top: 16px;
-    }
+.seccion {
+    width: 95%;
+    max-width: 1000px;
+    height: 65vh;
+    min-height: 350px;
+    max-height: 700px;
+    overflow-y: auto;
+    margin: 20px auto;
+    padding: 20px;
+    box-sizing: border-box;
+    scroll-margin-top: 16px;
+}
 
     .seccion-titulo {
       background: linear-gradient(90deg, var(--medio), var(--suave));
