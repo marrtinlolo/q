@@ -7,73 +7,6 @@ CONFIGURACION DE LA PAGINA
 # APARECEN AUTOMÁTICAMENTE EN SU DÍA.
 # ========================================
 
-# 3 DE MAYO - San Felipe y Santiago
-# san-felipe-y-santiago.png
-# 13 DE MAYO - Nuestra Señora de Fátima
-# virgen-de-fatima.png
-# 14 DE MAYO - San Matías
-# san-matias.png
-# 11 DE JUNIO - San Bernabé
-# san-bernabe.png
-# 24 DE JUNIO - San Juan Bautista
-# san-juan-bautista.png
-# 29 DE JUNIO - San Pedro y San Pablo
-# san-pedro-y-san-pablo.png
-# 3 DE JULIO - Santo Tomás
-# santo-tomas.png
-# 16 DE JULIO - Virgen del Carmen
-# virgen-del-carmen.png
-# 22 DE JULIO - Santa María Magdalena
-# santa-maria-magdalena.png
-# 25 DE JULIO - Santiago Apóstol
-# santiago-apostol.png
-# 26 DE JULIO - San Joaquín y Santa Ana
-# san-joaquin-y-santa-ana.png
-# 6 DE AGOSTO - Transfiguración del Señor
-# transfiguracion.png
-# 15 DE AGOSTO - Asunción de la Virgen
-# asuncion.png
-# 24 DE AGOSTO - San Bartolomé
-# san-bartolome.png
-# 8 DE SEPTIEMBRE - Natividad de la Virgen María
-# natividad-virgen-maria.png
-# 14 DE SEPTIEMBRE - Exaltación de la Santa Cruz
-# santa-cruz.png
-# 21 DE SEPTIEMBRE - San Mateo
-# san-mateo.png
-# 29 DE SEPTIEMBRE - Santos Arcángeles
-# santos-arcangeles.png
-# 4 DE OCTUBRE - San Francisco de Asís
-# san-francisco-de-asis.png
-# 12 DE OCTUBRE - Nuestra Señora del Pilar
-# virgen-del-pilar.png
-# 15 DE OCTUBRE - Santa Teresa de Jesús
-# santa-teresa-de-jesus.png
-# 18 DE OCTUBRE - San Lucas
-# san-lucas.png
-# 22 DE OCTUBRE - San Juan Pablo II
-# san-juan-pablo-ii.png
-# 28 DE OCTUBRE - San Simón y San Judas
-# san-simon-y-san-judas.png
-# 1 DE NOVIEMBRE - Todos los Santos
-# todos-los-santos.png
-# 30 DE NOVIEMBRE - San Andrés
-# san-andres.png
-#3 dic fjavier.png
-#7 de diciembre san_ambrosio.png
-# 8 DE DICIEMBRE - Inmaculada Concepción
-# inmaculada.png
-#12 de diciembre Virgen_de_Guadalupe.png
-#14 de diciembre san_juan_de_la_cruz.png
-# 25 DE DICIEMBRE - Nacimiento del Señor
-# nacimiento.png
-# 26 DE DICIEMBRE - San Esteban
-# san-esteban.png
-# 27 DE DICIEMBRE sagrada_familia.png - San Juan Evangelista
-# san-juan-evangelista.png
-#28 de diciembre santos_inocentes.png
-
-# NO TOCAR EL LISTADO DE FOTOGRAFÍAS
 # ========================================
 FOTO_DIA_01-01=santa-maria-madre-de-dios.png.png
 FOTO_DIA_02-01=basilio_Magno_Gregorio_nacianceno.png
@@ -146,19 +79,15 @@ FOTO_DIA_28-12=santos_inocentes.png
 
 # ENERO
 COLOR_DIA_01-01=3
-# 1 DE ENERO - santa-maria-madre-de-dios.png
 COLOR_DIA_02-01=3
-#2 de enero basilio_Magno_Gregorio_nacianceno.png
 COLOR_DIA_03-01=3
 COLOR_DIA_04-01=3
 COLOR_DIA_05-01=3
 COLOR_DIA_06-01=3
-# 6 DE ENERO - Epifanía reyes.png
 COLOR_DIA_07-01=3
 COLOR_DIA_08-01=3
 COLOR_DIA_09-01=3
 COLOR_DIA_10-01=3
-#10 de enero bautismo.png
 COLOR_DIA_11-01=1
 COLOR_DIA_12-01=1
 COLOR_DIA_13-01=1
@@ -169,21 +98,14 @@ COLOR_DIA_17-01=1
 COLOR_DIA_18-01=1
 COLOR_DIA_19-01=1
 COLOR_DIA_20-01=4
-#y 20 de enero. San_Sebastian.png
 COLOR_DIA_21-01=4
-#21 de enero Santa_Ines.png
 COLOR_DIA_22-01=4
-#22 de enero. San_Vicente.png
 COLOR_DIA_23-01=3
-#23 de enero San_Ildefonso.png
 COLOR_DIA_24-01=1
 COLOR_DIA_25-01=3
-# 25 DE ENERO -# conversion-san-pablo.png
 COLOR_DIA_26-01=3
-#26 de enero. Timoteo_Tito.png
 COLOR_DIA_27-01=1
 COLOR_DIA_28-01=3
-#28 de enero Tomas_Aquino.png
 COLOR_DIA_29-01=1
 COLOR_DIA_30-01=1
 COLOR_DIA_31-01=1
