@@ -574,99 +574,12 @@
     // ==========================================
     // FOTOGRAFÍAS HABITUALES
     // ==========================================
-    const fotografias = {
-      1: 'paloma.png',
-      2: 'estrella.png',
-      3: 'resucitado.png',
-      4: 'virgen.png',
-      5: 'cruz.png',
-      6: 'vela1.png',
-      7: 'vela2.png',
-      8: 'vela3.png',
-      9: 'vela4.png',
-      10: 'libre5.png',
-      11: 'libre6.png',
-      12: 'libre7.png',
-      13: 'libre8.png',
-      14: 'libre9.png',
-      15: 'libre10.png',
-      16: 'libre11.png',
-      17: 'libre12.png',
-      18: 'libre13.png',
-      19: 'libre14.png',
-      20: 'libre15.png',
-      21: 'libre16.png',
-      22: 'nacimiento.png'
-    };
+    
 
     // ==========================================
     // FOTOGRAFÍAS AUTOMÁTICAS DE FESTIVIDADES
     // ==========================================
-    const fotografiasEspeciales = {
-      '1-1': 'santa-maria-madre-de-dios.png.png',
-      '1-2': 'basilio_Magno_Gregorio_nacianceno.png',
-      '1-6': 'reyes.png',
-      '1-10': 'bautismo.png',
-      '1-20': 'San_Sebastian.png',
-      '1-21': 'Santa_Ines.png',
-      '1-22': 'San_Vicente.png',
-      '1-23': 'San_Ildefonso.png',
-      '1-25': 'conversion-san-pablo.png',
-      '1-26': 'Timoteo_Tito.png',
-      '1-28': 'Tomas_Aquino.png',
-      '2-2': 'presentacion-del-senor.png',
-      '2-5': 'santa_agueda.png',
-      '2-6': 'pablo_miki_y_compañeros.png',
-      '2-11': 'virgen_de_lourdes.png',
-      '2-22': 'catedra_de_san_pedro.png',
-      '2-23': 'san_policarpo.png',
-      '3-4': 'san_Casimiro.png',
-      '3-8': 'san_juan_de_Dios.png',
-      '3-9': 'santa_Francisca_Romana.png',
-      '3-18': 'san_Cirilo_de_jerusalen.png',
-      '3-19': 'san-jose.png',
-      '3-28': 'resucitado.png',
-      '4-4': 'divina_Misericordia.png',
-      '4-8': 'san_juan_bautista_de_la_salle.png',
-      '4-28': 'san_luis_maria_grignion_de_monfort.png',
-      
-      
-      '5-3': 'san-felipe-y-santiago.png',
-      '5-13': 'virgen-de-fatima.png',
-      '5-14': 'san-matias.png',
-      '6-11': 'san-bernabe.png',
-      '6-24': 'san-juan-bautista.png',
-      '6-29': 'san-pedro-y-san-pablo.png',
-      '7-3': 'santo-tomas.png',
-      '7-16': 'virgen-del-carmen.png',
-      '7-22': 'santa-maria-magdalena.png',
-      '7-25': 'santiago-apostol.png',
-      '7-26': 'san-joaquin-y-santa-ana.png',
-      '8-6': 'transfiguracion.png',
-      '8-15': 'asuncion.png',
-      '8-24': 'san-bartolome.png',
-      '9-8': 'natividad-virgen-maria.png',
-      '9-14': 'santa-cruz.png',
-      '9-21': 'san-mateo.png',
-      '9-29': 'santos-arcangeles.png',
-      '10-4': 'san-francisco-de-asis.png',
-      '10-12': 'virgen-del-pilar.png',
-      '10-15': 'santa-teresa-de-jesus.png',
-      '10-18': 'san-lucas.png',
-      '10-28': 'san-simon-y-san-judas.png',
-      '10-22': 'san-juan-pablo-ii.png',
-      '11-1': 'todos-los-santos.png',
-      '11-30': 'san-andres.png',
-      '12-3': 'fjavier.png',
-      '12-8': 'inmaculada.png',
-      '12-25': 'nacimiento.png',
-      '12-7': 'san_ambrosio.png',
-      '12-12': 'Virgen_de_Guadalupe.png',
-      '12-14': 'san_juan_de_la_cruz.png',
-      '12-26': 'san-esteban.png',
-      '12-27': 'sagrada_familia.png',
-      '12-28': 'santos_inocentes.png'
-    };
+    
 
     function obtenerNombreFotografia(archivo) {
       return archivo
@@ -701,10 +614,7 @@
       bloqueFoto.classList.add('visible');
     }
 
-    function aplicarFotografia(numero) {
-      const archivo = fotografias[numero];
-      mostrarFotografia(archivo);
-    }
+    
 
     // ==========================================
     // CORONA DE ADVIENTO Y VELAS
@@ -732,21 +642,16 @@
     let configuracionActual = {};
 
     function aplicarPortada(config) {
-      const ahora = new Date();
-      const claveFecha =
-        (ahora.getMonth() + 1) + '-' + ahora.getDate();
+  const ahora = new Date();
+  const dia = String(ahora.getDate()).padStart(2, '0');
+  const mes = String(ahora.getMonth() + 1).padStart(2, '0');
+  const claveFoto = 'FOTO_DIA_' + dia + '-' + mes;
 
-      const fotografiaEspecial = fotografiasEspeciales[claveFecha];
+  aplicarCorona(config);
 
-      aplicarCorona(config);
-
-      if (fotografiaEspecial) {
-        mostrarFotografia(fotografiaEspecial);
-      } else {
-        const numeroFoto = parseInt(config.FOTO || '0', 10);
-        aplicarFotografia(numeroFoto);
-      }
-    }
+  const archivo = config[claveFoto] || '';
+  mostrarFotografia(archivo);
+}
 
     // ==========================================
     // TÍTULO Y SUBTÍTULO
