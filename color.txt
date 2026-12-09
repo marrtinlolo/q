@@ -486,7 +486,7 @@ SUBTITULO=Adviento II
 FOTO=0
 
 # CORONA: 0 no mostrar, 1 mostrar
-CORONA=0
+CORONA=1
 
 # VELAS: de 0 a 4
 VELAS=2
