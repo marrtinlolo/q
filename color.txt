@@ -76,7 +76,67 @@ CONFIGURACION DE LA PAGINA
 
 # NO TOCAR EL LISTADO DE FOTOGRAFÍAS
 # ========================================
-
+FOTO_DIA_01-01=santa-maria-madre-de-dios.png.png
+FOTO_DIA_02-01=basilio_Magno_Gregorio_nacianceno.png
+FOTO_DIA_06-01=reyes.png
+FOTO_DIA_10-01=bautismo.png
+FOTO_DIA_20-01=San_Sebastian.png
+FOTO_DIA_21-01=Santa_Ines.png
+FOTO_DIA_22-01=San_Vicente.png
+FOTO_DIA_23-01=San_Ildefonso.png
+FOTO_DIA_25-01=conversion-san-pablo.png
+FOTO_DIA_26-01=Timoteo_Tito.png
+FOTO_DIA_28-01=Tomas_Aquino.png
+FOTO_DIA_02-02=presentacion-del-senor.png
+FOTO_DIA_05-02=santa_agueda.png
+FOTO_DIA_06-02=pablo_miki_y_compañeros.png
+FOTO_DIA_11-02=virgen_de_lourdes.png
+FOTO_DIA_22-02=catedra_de_san_pedro.png
+FOTO_DIA_23-02=san_policarpo.png
+FOTO_DIA_04-03=san_Casimiro.png
+FOTO_DIA_08-03=san_juan_de_Dios.png
+FOTO_DIA_09-03=santa_Francisca_Romana.png
+FOTO_DIA_18-03=san_Cirilo_de_jerusalen.png
+FOTO_DIA_19-03=san-jose.png
+FOTO_DIA_28-03=resucitado.png
+FOTO_DIA_04-04=divina_Misericordia.png
+FOTO_DIA_08-04=san_juan_bautista_de_la_salle.png
+FOTO_DIA_28-04=san_luis_maria_grignion_de_monfort.png
+FOTO_DIA_03-05=san-felipe-y-santiago.png
+FOTO_DIA_13-05=virgen-de-fatima.png
+FOTO_DIA_14-05=san-matias.png
+FOTO_DIA_11-06=san-bernabe.png
+FOTO_DIA_24-06=san-juan-bautista.png
+FOTO_DIA_29-06=san-pedro-y-san-pablo.png
+FOTO_DIA_03-07=santo-tomas.png
+FOTO_DIA_16-07=virgen-del-carmen.png
+FOTO_DIA_22-07=santa-maria-magdalena.png
+FOTO_DIA_25-07=santiago-apostol.png
+FOTO_DIA_26-07=san-joaquin-y-santa-ana.png
+FOTO_DIA_06-08=transfiguracion.png
+FOTO_DIA_15-08=asuncion.png
+FOTO_DIA_24-08=san-bartolome.png
+FOTO_DIA_08-09=natividad-virgen-maria.png
+FOTO_DIA_14-09=santa-cruz.png
+FOTO_DIA_21-09=san-mateo.png
+FOTO_DIA_29-09=santos-arcangeles.png
+FOTO_DIA_04-10=san-francisco-de-asis.png
+FOTO_DIA_12-10=virgen-del-pilar.png
+FOTO_DIA_15-10=santa-teresa-de-jesus.png
+FOTO_DIA_18-10=san-lucas.png
+FOTO_DIA_22-10=san-juan-pablo-ii.png
+FOTO_DIA_28-10=san-simon-y-san-judas.png
+FOTO_DIA_01-11=todos-los-santos.png
+FOTO_DIA_30-11=san-andres.png
+FOTO_DIA_03-12=fjavier.png
+FOTO_DIA_07-12=san_ambrosio.png
+FOTO_DIA_08-12=inmaculada.png
+FOTO_DIA_12-12=Virgen_de_Guadalupe.png
+FOTO_DIA_14-12=san_juan_de_la_cruz.png
+FOTO_DIA_25-12=nacimiento.png
+FOTO_DIA_26-12=san-esteban.png
+FOTO_DIA_27-12=sagrada_familia.png
+FOTO_DIA_28-12=santos_inocentes.png
 # ========================================
 # COLOR DE CADA DÍA DEL AÑO
 # 1=verde, 2=morado, 3=amarillo, 4=rojo, 5=rosa,6= Blanco
