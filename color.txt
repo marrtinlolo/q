@@ -131,7 +131,7 @@ FOTO_DIA_30-11=san-andres.png
 FOTO_DIA_03-12=fjavier.png
 FOTO_DIA_07-12=san_ambrosio.png
 FOTO_DIA_08-12=inmaculada.png
-#FOTO_DIA_09-12= estrella.png
+FOTO_DIA_09-12= estrella.png
 FOTO_DIA_12-12=Virgen_de_Guadalupe.png
 FOTO_DIA_14-12=san_juan_de_la_cruz.png
 FOTO_DIA_25-12=nacimiento.png
@@ -549,7 +549,7 @@ COLOR_DIA_05-12=2
 COLOR_DIA_06-12=2
 COLOR_DIA_07-12=3
 COLOR_DIA_08-12=3
-COLOR_DIA_09-12=1
+COLOR_DIA_09-12=2
 COLOR_DIA_10-12=2
 COLOR_DIA_11-12=2
 COLOR_DIA_12-12=3
@@ -584,7 +584,7 @@ SUBTITULO=Adviento IIl
 FOTO=0
 
 # CORONA: 0 no mostrar, 1 mostrar
-CORONA=1
+CORONA=0
 
 # VELAS: de 0 a 4
 VELAS=3
