@@ -22,17 +22,21 @@ FOTO_DIA_28-01=Tomas_Aquino.png
 FOTO_DIA_02-02=presentacion-del-senor.png
 FOTO_DIA_05-02=santa_agueda.png
 FOTO_DIA_06-02=pablo_miki_y_compañeros.png
+FOTO_DIA_10-02=ceniza.png
 FOTO_DIA_11-02=virgen_de_lourdes.png
 FOTO_DIA_22-02=catedra_de_san_pedro.png
 FOTO_DIA_23-02=san_policarpo.png
 FOTO_DIA_04-03=san_Casimiro.png
 FOTO_DIA_08-03=san_juan_de_Dios.png
 FOTO_DIA_09-03=santa_Francisca_Romana.png
+FOTO_DIA_17-03=san_patricio.png
 FOTO_DIA_18-03=san_Cirilo_de_jerusalen.png
 FOTO_DIA_19-03=san-jose.png
 FOTO_DIA_28-03=resucitado.png
 FOTO_DIA_04-04=divina_Misericordia.png
+FOTO_DIA_04-04=anunciacion.png
 FOTO_DIA_08-04=san_juan_bautista_de_la_salle.png
+FOTO_DIA_21-04=san_anselmo.png
 FOTO_DIA_28-04=san_luis_maria_grignion_de_monfort.png
 FOTO_DIA_03-05=san-felipe-y-santiago.png
 FOTO_DIA_13-05=virgen-de-fatima.png
@@ -113,20 +117,15 @@ COLOR_DIA_31-01=1
 # FEBRERO
 COLOR_DIA_01-02=1
 COLOR_DIA_02-02=3
-# 2 DE FEBRERO - presentacion-del-senor.png
 COLOR_DIA_03-02=1
 COLOR_DIA_04-02=1
 COLOR_DIA_05-02=4
-#5 de febrero santa_agueda.png
 COLOR_DIA_06-02=4
-#6 de febrero pablo_miki_y_compañeros.png
 COLOR_DIA_07-02=1
 COLOR_DIA_08-02=1
 COLOR_DIA_09-02=1
 COLOR_DIA_10-02=2
-#ceniza.png
 COLOR_DIA_11-02=3
-#11 de febrero virgen_de_lourdes.png
 COLOR_DIA_12-02=2
 COLOR_DIA_13-02=2
 COLOR_DIA_14-02=2
@@ -138,9 +137,7 @@ COLOR_DIA_19-02=2
 COLOR_DIA_20-02=2
 COLOR_DIA_21-02=2
 COLOR_DIA_22-02=3
-#22 de febrero catedra_de_san_pedro.png
 COLOR_DIA_23-02=4
-#23 de febrero san_policarpo.png
 COLOR_DIA_24-02=2
 COLOR_DIA_25-02=2
 COLOR_DIA_26-02=2
@@ -153,16 +150,11 @@ COLOR_DIA_01-03=2
 COLOR_DIA_02-03=2
 COLOR_DIA_03-03=2
 COLOR_DIA_04-03=3
-#san_ Casimiro.png
-
 COLOR_DIA_05-03=2
 COLOR_DIA_06-03=2
 COLOR_DIA_07-03=2
 COLOR_DIA_08-03=3
-#san_juan_de_Dios.png
-
 COLOR_DIA_09-03=3
-#santa_ Francisca_Romana.png
 COLOR_DIA_10-03=2
 COLOR_DIA_11-03=2
 COLOR_DIA_12-03=2
@@ -173,23 +165,16 @@ COLOR_DIA_16-03=2
 COLOR_DIA_17-03=3
 #san_patricio.png
 COLOR_DIA_18-03=3
-#san_ Cirilo_de_jerusalen.png
 COLOR_DIA_19-03=3
-
-# san-jose.png
-
 COLOR_DIA_20-03=2
 COLOR_DIA_21-03=2
 COLOR_DIA_22-03=2
 COLOR_DIA_23-03=2
 COLOR_DIA_24-03=2
 COLOR_DIA_25-03=2
-
-
 COLOR_DIA_26-03=1
 COLOR_DIA_27-03=1
 COLOR_DIA_28-03=3
-#resucitado.png
 COLOR_DIA_29-03=1
 COLOR_DIA_30-03=1
 COLOR_DIA_31-03=1
@@ -199,13 +184,10 @@ COLOR_DIA_01-04=1
 COLOR_DIA_02-04=1
 COLOR_DIA_03-04=1
 COLOR_DIA_04-04=3
-#divina_Misericordia.png
 COLOR_DIA_05-04=3
-## anunciacion.png
 COLOR_DIA_06-04=1
 COLOR_DIA_07-04=1
 COLOR_DIA_08-04=3
-#san_juan_bautista_de_la_salle.png
 COLOR_DIA_09-04=1
 COLOR_DIA_10-04=1
 COLOR_DIA_11-04=1
@@ -219,7 +201,6 @@ COLOR_DIA_18-04=1
 COLOR_DIA_19-04=1
 COLOR_DIA_20-04=1
 COLOR_DIA_21-04=3
-#san_anselmo.png
 COLOR_DIA_22-04=1
 COLOR_DIA_23-04=1
 COLOR_DIA_24-04=1
@@ -227,7 +208,6 @@ COLOR_DIA_25-04=1
 COLOR_DIA_26-04=1
 COLOR_DIA_27-04=1
 COLOR_DIA_28-04=3
-#san_luis_maria_grignion_de_monfort
 COLOR_DIA_29-04=1
 COLOR_DIA_30-04=1
 
