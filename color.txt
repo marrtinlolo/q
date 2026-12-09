@@ -4,7 +4,6 @@ CONFIGURACION DE LA PAGINA
 
 # ========================================
 # FOTOGRAFÍAS AUTOMÁTICAS POR FECHA
-# NO SE SELECCIONAN CON FOTO.
 # APARECEN AUTOMÁTICAMENTE EN SU DÍA.
 # ========================================
 
@@ -549,7 +548,7 @@ COLOR_DIA_05-12=2
 COLOR_DIA_06-12=2
 COLOR_DIA_07-12=3
 COLOR_DIA_08-12=3
-COLOR_DIA_09-12=2
+COLOR_DIA_09-12=5
 COLOR_DIA_10-12=2
 COLOR_DIA_11-12=2
 COLOR_DIA_12-12=3
@@ -576,8 +575,8 @@ COLOR_DIA_31-12=3
 # ========================================
 # TITULO Y SUBTITULO
 # ========================================
-TITULO= Pa Sierra(Prádena...)
-SUBTITULO=Adviento IIl
+TITULO= Parroquia Sierra(Prádena...)
+SUBTITULO=Adviento II
 
 # FOTO: 0 ninguna, 1 paloma, 2 estrella, 3 resucitado,
 # 4 virgen, 5 cruz, 6 vela1, 7 vela2, 8 vela3, 9 vela4
@@ -587,7 +586,7 @@ FOTO=0
 CORONA=0
 
 # VELAS: de 0 a 4
-VELAS=3
+VELAS=32
 
 # NUMERO DE VENTANAS: de 1 a 15
 NUM_VENTANAS=4
