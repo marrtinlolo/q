@@ -503,12 +503,12 @@ SECCION2=Horarios Misas,etc
 ARCHIVO2=horarios.txt
 
 # VENTANA 3
-SECCION3=Lecturas
-ARCHIVO3=lecturas.txt
+#SECCION3=Lecturas
+#ARCHIVO3=lecturas.txt
 
 # VENTANA 4
 SECCION4=Santos y Festividades
-ARCHIVO4=aviso2.txt
+ARCHIVO4=santo.txt
 
 # VENTANA 5
 SECCION5=77777
