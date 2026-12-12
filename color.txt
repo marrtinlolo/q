@@ -502,6 +502,7 @@ ARCHIVO1=aviso1.txt
 SECCION2=Horarios Misas,etc
 ARCHIVO2=horarios.txt
 
+# VENTANA 4
 SECCION3=Lecturas
 ARCHIVO3=lecturas.txt
 
