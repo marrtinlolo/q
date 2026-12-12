@@ -506,12 +506,12 @@ ARCHIVO1=horarios.txt
 
 # VENTANA 3
 SECCION3=77777
-ARCHIVO5=p.txt
+ARCHIVO3=p.txt
 
 
 # VENTANA 4
 SECCION4=77777
-ARCHIVO5=p.txt
+ARCHIVO4=p.txt
 
 # VENTANA 5
 SECCION5=77777
@@ -519,7 +519,7 @@ ARCHIVO5=aviso2.txt
 
 # VENTANA 6
 SECCION6=Información
-ARCHIVO7=Informacion.txt
+ARCHIVO6=Informacion.txt
 
 # VENTANA 7
 SECCION7=Información
