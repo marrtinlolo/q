@@ -502,21 +502,9 @@ ARCHIVO1=aviso1.txt
 SECCION2=Horarios Misas,etc
 ARCHIVO2=horarios.txt
 
-# VENTANA 4
-SECCION3=Lecturas
-ARCHIVO3=lecturas.txt
 
-# VENTANA 4
-SECCION4=Santos y Festividades
-ARCHIVO4=santo.txt
 
-# VENTANA 5
-SECCION5=77777
-ARCHIVO5=p.txt
 
-# VENTANA 6
-SECCION6=Noticias
-ARCHIVO6=noticias.txt
 
 # VENTANA 7
 SECCION7=Información
