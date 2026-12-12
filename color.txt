@@ -495,12 +495,12 @@ VELAS=2
 NUM_VENTANAS=7
 
 # VENTANA 1
-SECCION1=Avisos
-ARCHIVO1=aviso1.txt
+SECCION2=Avisos
+ARCHIVO2=aviso1.txt
 
 # VENTANA 2
-SECCION2=Horarios Misas,etc
-ARCHIVO2=horarios.txt
+SECCION1=Horarios Misas,etc
+ARCHIVO1=horarios.txt
 
 
 
@@ -517,8 +517,11 @@ ARCHIVO5=p.txt
 SECCION5=77777
 ARCHIVO5=aviso2.txt
 
-
 # VENTANA 6
+SECCION6=Información
+ARCHIVO7=Informacion.txt
+
+# VENTANA 7
 SECCION7=Información
 ARCHIVO7=Informacion.txt
 
