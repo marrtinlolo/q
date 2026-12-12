@@ -1,4 +1,4 @@
-================================
+uy================================
 CONFIGURACION DE LA PAGINA
 =================================
 
@@ -502,9 +502,8 @@ ARCHIVO1=aviso1.txt
 SECCION2=Horarios Misas,etc
 ARCHIVO2=horarios.txt
 
-# VENTANA 3
-#SECCION3=Lecturas
-#ARCHIVO3=lecturas.txt
+SECCION3=Lecturas
+ARCHIVO3=lecturas.txt
 
 # VENTANA 4
 SECCION4=Santos y Festividades
