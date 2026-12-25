@@ -88,7 +88,7 @@ FOTO_DIA_12-12=Virgen_de_Guadalupe.png
 FOTO_DIA_14-12=san_juan_de_la_CRUZ.png
 FOTO_DIA_21-12=san_pedro_canisio.png
 FOTO_DIA_23-12=san_juan_de_kety.png
-FOTO_DIA_25-12=navidad.png
+FOTO_DIA_25-12=inmaculada.png
 FOTO_DIA_26-12=san-esteban.png
 FOTO_DIA_27-12=sagrada_familia.png
 FOTO_DIA_28-12=santos_inocentes.png
@@ -484,7 +484,7 @@ COLOR_DIA_21-12=2
 COLOR_DIA_22-12=2
 COLOR_DIA_23-12=2
 COLOR_DIA_24-12=2
-COLOR_DIA_25-12=3
+COLOR_DIA_25-12=5
 COLOR_DIA_26-12=4
 COLOR_DIA_27-12=3
 COLOR_DIA_28-12=4
@@ -495,8 +495,8 @@ COLOR_DIA_31-12=3
 # ========================================
 # TITULO Y SUBTITULO
 # ========================================
-TITULO= Parroquia Sierra(Prádena...)
-SUBTITULO=Adviento III
+TITULO= Parroquia S...)
+SUBTITULO=Advie
 
 # ========================================
 # FOTO Y DECORACIÓN
@@ -510,7 +510,7 @@ CORONA_DIAS=30-11,07-12,14-12,21-12,25-12
 VELAS_DIA_30-11=1
 VELAS_DIA_07-12=2
 VELAS_DIA_14-12=3
-VELAS_DIA_21-12=4
+VELAS_DIA_25-12=1
 
 # NUMERO DE VENTANAS: de 1 a 15
 NUM_VENTANAS=4
