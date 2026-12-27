@@ -90,8 +90,8 @@ FOTO_DIA_21-12=san_pedro_canisio.png
 FOTO_DIA_23-12=san_juan_de_kety.png
 FOTO_DIA_25-12=inmaculada.png
 FOTO_DIA_26-12=san-esteban.png
-FOTO_DIA_27-12=sagrada_familia.png
-FOTO_DIA_28-12=santos_inocentes.png
+FOTO_DIA_27-12=inmaculada.png
+FOTO_DIA_28-12=estrella.png
 FOTO_DIA_29-12=santo_tomas_becket.png 
 FOTO_DIA_31-12=san_silvestre_I.png
 
